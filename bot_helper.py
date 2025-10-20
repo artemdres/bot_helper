@@ -1,10 +1,15 @@
 import telebot
 import json
+import requests
+
+tokin = "7366659022:AAHDGcApTqqZtUh1evAarOVr_c4ZNZOMW5Q"
+
+requests.get(f"https://api.telegram.org/bot{tokin}/deleteWebhook")
 
 
 
 
-tokin="7366659022:AAHDGcApTqqZtUh1evAarOVr_c4ZNZOMW5Q"
+
 bot=telebot.TeleBot(tokin)
 slovar_zalobov={}
 
